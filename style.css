@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Comfortaa', sans-serif;
+}
+
+body {
+    background-image:
+            radial-gradient(at 86% 45%, hsla(22, 70%, 77%, 1) 0px, transparent 50%),
+            radial-gradient(at 21% 96%, hsla(294, 82%, 79%, 1) 0px, transparent 50%),
+            radial-gradient(at 16% 5%, hsla(193, 63%, 69%, 1) 0px, transparent 50%),
+            radial-gradient(at 94% 56%, hsla(352, 76%, 61%, 1) 0px, transparent 50%),
+            radial-gradient(at 66% 76%, hsla(160, 73%, 62%, 1) 0px, transparent 50%),
+            radial-gradient(at 7% 2%, hsla(32, 97%, 73%, 1) 0px, transparent 50%),
+            radial-gradient(at 49% 76%, hsla(59, 86%, 79%, 1) 0px, transparent 50%);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 1.5rem;
+}
+
+.inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.input-f, .input-s {
+    display: flex;
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+input {
+    flex: 1;
+    border: none;
+    padding: 12px;
+    font-size: 1rem;
+    background: transparent;
+    outline: none;
+    width: 60%;
+}
+
+select {
+    border: none;
+    background: #eee;
+    padding: 0 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    outline: none;
+    transition: background 0.3s;
+}
+
+select:hover {
+    background: #e0e0e0;
+}
+
+#convert-btn {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: #4A90E2;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.3s;
+}
+
+#convert-btn:hover {
+    background: #357ABD;
+}
+
+#convert-btn:active {
+    transform: scale(0.98);
+}
+
+#second-num {
+    color: #4A90E2;
+    font-weight: bold;
+}
